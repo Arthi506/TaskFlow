@@ -1,0 +1,85 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskFlow - Task Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="container">
+
+        <header class="header">
+            <h1>TaskFlow</h1>
+            <button id="themeToggle">🌙 Dark Mode</button>
+            <p>Your personal task manager</p>
+        </header>
+
+        <section class="stats">
+            <div class="stat-card">
+                <h2 id="totalTasks">0</h2>
+                <p>Total Tasks</p>
+            </div>
+
+            <div class="stat-card">
+                <h2 id="completedTasks">0</h2>
+                <p>Completed</p>
+            </div>
+
+            <div class="stat-card">
+                <h2 id="pendingTasks">0</h2>
+                <p>Pending</p>
+            </div>
+        </section>
+
+        <section class="task-input">
+            <input
+                type="text"
+                id="taskInput"
+                placeholder="Enter your task..."
+            >
+
+            <button id="addTaskBtn">Add Task</button>
+        </section>
+        <section class="search-box">
+    <input
+        type="text"
+        id="searchInput"
+        placeholder="Search your tasks..."
+    >
+</section>
+
+        <section class="filters">
+            <button data-filter="all" class="active">All</button>
+            <button data-filter="active">Active</button>
+            <button data-filter="completed">Completed</button>
+        </section>
+
+        <section>
+            <ul id="taskList"></ul>
+        </section>
+
+    </main>
+<div id="editModal" class="modal">
+    <div class="modal-content">
+        <h2>Edit Task</h2>
+
+        <input
+            type="text"
+            id="editTaskInput"
+            placeholder="Update your task..."
+        >
+
+        <div class="modal-buttons">
+            <button id="saveEditBtn">Save Changes</button>
+            <button id="cancelEditBtn">Cancel</button>
+        </div>
+    </div>
+</div>
+    <script src="script.js"></script>
+    <!-- Edit Task Modal -->
+
+</body>
+</html>
